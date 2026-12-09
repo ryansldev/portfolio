@@ -22,7 +22,7 @@ export const links = {
 export const copy = {
   en: {
     title: "Ryan Lima | Full Stack Software Engineer",
-    description: "Full Stack Software Engineer with nearly 5 years in TypeScript, Node.js, React, and Ruby on Rails. Builds SolarZ’s WhatsApp customer service platform; founded the software house sl.dev. Brazil-based, open to remote roles.",
+    description: "Full Stack Software Engineer (TypeScript, Node.js, React, Rails). Builds SolarZ’s WhatsApp platform; founder of sl.dev. Open to remote roles.",
     jobTitle: "Software Engineer",
     photoAlt: "Portrait of Ryan Lima",
     role: "Full Stack Software Engineer (TypeScript · Node.js · Ruby on Rails · React)",
@@ -127,7 +127,7 @@ export const copy = {
   },
   pt: {
     title: "Ryan Lima | Full Stack Software Engineer",
-    description: "Full Stack Software Engineer com quase 5 anos em TypeScript, Node.js, React e Ruby on Rails. Constrói a plataforma de atendimento via WhatsApp da SolarZ; fundou a software house sl.dev. Aberto a vagas remotas.",
+    description: "Full Stack Software Engineer (TypeScript, Node.js, React, Rails). Constrói a plataforma de WhatsApp da SolarZ; fundador da sl.dev. Aberto a vagas remotas.",
     jobTitle: "Software Engineer",
     photoAlt: "Foto de Ryan Lima",
     role: "Full Stack Software Engineer (TypeScript · Node.js · Ruby on Rails · React)",

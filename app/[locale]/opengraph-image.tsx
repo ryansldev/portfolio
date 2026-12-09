@@ -4,7 +4,7 @@ import { ImageResponse } from "next/og";
 import { notFound } from "next/navigation";
 import { copy, hasLocale } from "../i18n";
 
-export const alt = "Ryan Lima · Software Engineer";
+export const alt = "Ryan Lima · Full Stack Software Engineer (TypeScript · Node.js · Ruby on Rails · React)";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -28,7 +28,7 @@ export default async function OpengraphImage({ params }: { params: Promise<{ loc
           height: "100%",
           display: "flex",
           alignItems: "center",
-          gap: 56,
+          gap: 48,
           padding: "0 72px",
           background: "#111316",
           color: "#ffffff",
@@ -37,11 +37,11 @@ export default async function OpengraphImage({ params }: { params: Promise<{ loc
         <img
           src={photoSrc}
           alt=""
-          width={320}
-          height={320}
+          width={280}
+          height={280}
           style={{ borderRadius: 9999, border: "6px solid #424345" }}
         />
-        <div style={{ display: "flex", flexDirection: "column", gap: 16, maxWidth: 680 }}>
+        <div style={{ display: "flex", flexDirection: "column", gap: 16, flex: 1 }}>
           <div style={{ fontSize: 96, fontWeight: 500, lineHeight: 1.05 }}>Ryan Lima</div>
           <div style={{ display: "flex", flexDirection: "column", fontSize: 44, lineHeight: 1.25 }}>
             {headline.split(" · ").map((part) => (
@@ -49,7 +49,7 @@ export default async function OpengraphImage({ params }: { params: Promise<{ loc
             ))}
           </div>
           {stack && (
-            <div style={{ fontSize: 36, color: "#d4d4d4", lineHeight: 1.3 }}>{stack}</div>
+            <div style={{ fontSize: 34, color: "#d4d4d4", lineHeight: 1.3 }}>{stack}</div>
           )}
           <div style={{ marginTop: 12, fontSize: 34, color: "#d4d4d4" }}>ryansldev.com.br</div>
         </div>
