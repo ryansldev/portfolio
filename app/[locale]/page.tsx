@@ -194,7 +194,7 @@ function profileJsonLd(locale: Locale) {
         addressCountry: "BR",
       },
       knowsLanguage: ["pt-BR", "en"],
-      knowsAbout: ["TypeScript", "Node.js", "NestJS", "Ruby on Rails", "Vue.js", "React", "Next.js", "PostgreSQL", "Full Stack"],
+      knowsAbout: ["TypeScript", "Node.js", "NestJS", "Ruby on Rails", "Vue.js", "React", "Next.js", "PostgreSQL", "Full Stack", "AI-native development", "Claude Code"],
     },
   };
 }
