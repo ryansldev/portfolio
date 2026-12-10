@@ -4,7 +4,7 @@ import { ImageResponse } from "next/og";
 import { notFound } from "next/navigation";
 import { copy, hasLocale } from "../i18n";
 
-export const alt = "Ryan Lima · Full Stack Software Engineer (TypeScript · Node.js · Ruby on Rails · React)";
+export const alt = "Ryan Lima · AI-Native Full Stack Engineer (TypeScript · Node.js · Ruby on Rails · React)";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
